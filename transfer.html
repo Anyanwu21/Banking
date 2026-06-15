@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transfer Funds | NovaBank</title>
+
+<link rel="stylesheet" href="transfer.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+
+    <div class="logo">
+        <h2>SecureBank</h2>
+    </div>
+
+    <ul>
+        <li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+        <li class="active"><a href="transfer.html"><i class="fas fa-money-bill-transfer"></i> Transfer</a></li>
+        <li><a href="account.html"><i class="fas fa-wallet"></i> Accounts</a></li>
+        <li><a href="card.html"><i class="fas fa-credit-card"></i> Cards</a></li>
+        <li><a href="settings.html"><i class="fas fa-gear"></i> Settings</a></li>
+    </ul>
+
+</div>
+
+<!-- Main Content -->
+<div class="main-content">
+
+    <div class="header">
+        <h1>Money Transfer</h1>
+        <p>Send money securely to any bank account.</p>
+    </div>
+
+    <!-- Balance Card -->
+    <div class="balance-card">
+        <h3>Available Balance</h3>
+        <h2>$24,500.00</h2>
+    </div>
+
+    <!-- Transfer Form -->
+    <div class="transfer-card">
+
+        <h2>Transfer Details</h2>
+
+        <form>
+
+            <div class="form-group">
+                <label>Recipient Name</label>
+                <input type="text" placeholder="Enter recipient name">
+            </div>
+
+            <div class="form-group">
+                <label>Bank Name</label>
+                <select>
+                    <option>Select Bank</option>
+                    <option>NovaBank</option>
+                    <option>First Bank</option>
+                    <option>GTBank</option>
+                    <option>Access Bank</option>
+                    <option>UBA</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Account Number</label>
+                <input type="text" placeholder="Enter account number">
+            </div>
+
+            <div class="form-group">
+                <label>Amount</label>
+                <input type="number" placeholder="Enter amount">
+            </div>
+
+            <div class="form-group">
+                <label>Description</label>
+                <textarea placeholder="Transfer description"></textarea>
+            </div>
+
+            <button type="submit">
+                <i class="fas fa-paper-plane"></i>
+                Transfer Funds
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- Recent Transfers -->
+    <div class="recent-transfers">
+
+        <h2>Recent Transfers</h2>
+
+        <table>
+
+            <tr>
+                <th>Recipient</th>
+                <th>Bank</th>
+                <th>Amount</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>John Smith</td>
+                <td>GTBank</td>
+                <td>$500</td>
+                <td><span class="success">Completed</span></td>
+            </tr>
+
+            <tr>
+                <td>Sarah Johnson</td>
+                <td>UBA</td>
+                <td>$250</td>
+                <td><span class="pending">Pending</span></td>
+            </tr>
+
+            <tr>
+                <td>Michael Brown</td>
+                <td>Access Bank</td>
+                <td>$1,200</td>
+                <td><span class="success">Completed</span></td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+  <script src="/transfer.js"></script>
+</body>
+</html>

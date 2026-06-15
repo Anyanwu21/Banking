@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings | NovaBank</title>
+
+<link rel="stylesheet" href="settings.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+
+    <div class="logo">
+        <h2>SecureBank</h2>
+    </div>
+
+    <ul>
+        <li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+        <li><a href="account.html"><i class="fas fa-wallet"></i> Accounts</a></li>
+        <li><a href="transfer.html"><i class="fas fa-money-bill-transfer"></i> Transfer</a></li>
+        <li><a href="investment.html"><i class="fas fa-chart-line"></i> Investments</a></li>
+        <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+        <li class="active">
+            <a href="#"><i class="fas fa-gear"></i> Settings</a>
+        </li>
+    </ul>
+
+</div>
+
+<!-- Main Content -->
+<div class="main-content">
+
+    <div class="header">
+        <h1>Account Settings</h1>
+        <p>Manage your banking preferences and security options.</p>
+    </div>
+
+    <!-- Settings Sections -->
+
+    <div class="settings-card">
+
+        <h2>Appearance</h2>
+
+        <div class="setting-item">
+            <div>
+                <h4>Dark Mode</h4>
+                <p>Enable or disable dark theme.</p>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+    </div>
+
+    <div class="settings-card">
+
+        <h2>Notifications</h2>
+
+        <div class="setting-item">
+            <div>
+                <h4>Email Alerts</h4>
+                <p>Receive transaction notifications.</p>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="setting-item">
+            <div>
+                <h4>SMS Alerts</h4>
+                <p>Receive account activity alerts.</p>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+    </div>
+
+    <div class="settings-card">
+
+        <h2>Security</h2>
+
+        <div class="setting-item">
+            <div>
+                <h4>Two-Factor Authentication</h4>
+                <p>Add an extra layer of account security.</p>
+            </div>
+
+            <button>Enable</button>
+        </div>
+
+        <div class="setting-item">
+            <div>
+                <h4>Change Password</h4>
+                <p>Update your login password.</p>
+            </div>
+
+            <button>Change</button>
+        </div>
+
+    </div>
+
+    <div class="settings-card">
+
+        <h2>Account Management</h2>
+
+        <div class="setting-item">
+            <div>
+                <h4>Download Statements</h4>
+                <p>Export account statements as PDF.</p>
+            </div>
+
+            <button>Download</button>
+        </div>
+
+        <div class="setting-item">
+            <div>
+                <h4>Close Account</h4>
+                <p>Permanently close your banking account.</p>
+            </div>
+
+            <button class="danger-btn">Close</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="settings.js"></script>
+
+</body>
+</html>

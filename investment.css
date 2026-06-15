@@ -1,0 +1,214 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    display:flex;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:#020617;
+    position:absolute;
+    padding:30px 20px;
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.logo h2{
+    color:#38bdf8;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:15px 0;
+}
+
+.sidebar ul li a{
+    display:block;
+    padding:15px;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul .active a{
+    background:#38bdf8;
+}
+
+.sidebar i{
+    margin-right:10px;
+}
+
+/* Main */
+
+.main-content{
+    width:100%;
+    margin-left:250px;
+    padding:30px;
+}
+
+.header p{
+    color:#cbd5e1;
+    margin-top:8px;
+}
+
+/* Summary */
+
+.summary{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.summary-card{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(15px);
+    padding:25px;
+    border-radius:20px;
+}
+
+.summary-card h4{
+    color:#cbd5e1;
+}
+
+.summary-card h2{
+    margin:15px 0;
+    color:#38bdf8;
+}
+
+.profit{
+    color:#22c55e;
+}
+
+/* Plans */
+
+.plans{
+    margin-top:40px;
+}
+
+.plan-grid{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.plan-card{
+    background:rgba(255,255,255,.05);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+}
+
+.plan-card:hover{
+    transform:translateY(-10px);
+}
+
+.plan-card i{
+    font-size:50px;
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.plan-card h2{
+    margin:15px 0;
+    color:#38bdf8;
+}
+
+.featured{
+    border:2px solid #38bdf8;
+}
+
+.plan-card button{
+    margin-top:20px;
+    padding:12px 30px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    color:white;
+    cursor:pointer;
+    overflow: hidden;
+}
+
+/* Portfolio */
+
+.portfolio{
+    margin-top:40px;
+    background:rgba(255,255,255,.05);
+    padding:25px;
+    border-radius:20px;
+}
+
+.portfolio h2{
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th, td{
+    text-align:left;
+    padding:15px;
+}
+
+tr{
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.active-status{
+    color:#22c55e;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.sidebar{
+    width:80px;
+}
+
+.sidebar .logo h2{
+    display:none;
+}
+
+.sidebar ul li a{
+    font-size:0;
+    text-align:center;
+}
+
+.sidebar ul li a i{
+    font-size:20px;
+    margin:0;
+}
+
+.main-content{
+    margin-left:80px;
+}
+
+table{
+    display:block;
+    overflow-x:hidden;
+}
+
+}

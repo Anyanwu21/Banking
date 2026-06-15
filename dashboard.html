@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaBank Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+
+    <div class="logo">
+        <h2>Secure Bank</h2>
+    </div>
+
+    <ul>
+        <li class="active">
+            <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+        </li>
+
+        <li>
+            <a href="account.html"><i class="fas fa-wallet"></i> Accounts</a>
+        </li>
+
+        <li>
+            <a href="transfer.html"><i class="fas fa-money-bill-transfer"></i> Transfer</a>
+        </li>
+
+        <li>
+            <a href="/card.html"><i class="fas fa-credit-card"></i> Cards</a>
+        </li>
+
+        <li>
+            <a href="investment.html"><i class="fas fa-chart-line"></i> Investments</a>
+        </li>
+
+        <li>
+            <a href="profile.html"><i class="fas fa-user"></i> Profile</a>
+        </li>
+
+        <li>
+            <a href="logout.html"><i class="fas fa-right-from-bracket"></i> Logout</a>
+        </li>
+    </ul>
+
+</div>
+
+<!-- Main Content -->
+<div class="main-content">
+
+    <!-- Top Bar -->
+    <div class="topbar">
+
+        <div class="search-box">
+            <input type="text" placeholder="Search...">
+            <i class="fas fa-search"></i>
+        </div>
+
+        <div class="user">
+            <img src="https://i.pravatar.cc/150?img=15">
+            <span>Welcome, Caleb</span>
+        </div>
+
+    </div>
+
+    <!-- Balance Cards -->
+    <div class="cards">
+
+        <div class="card">
+            <h4>Total Balance</h4>
+            <h2>$24,500.00</h2>
+            <p>Available Funds</p>
+        </div>
+
+        <div class="card">
+            <h4>Savings</h4>
+            <h2>$10,200.00</h2>
+            <p>+8.2% Growth</p>
+        </div>
+
+        <div class="card">
+            <h4>Investments</h4>
+            <h2>$8,750.00</h2>
+            <p>+15.4% Return</p>
+        </div>
+
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="actions">
+
+        <button><i class="fas fa-paper-plane"></i> Send Money</button>
+
+        <button><i class="fas fa-download"></i> Receive</button>
+
+        <button><i class="fas fa-plus-circle"></i> Deposit</button>
+
+        <button><i class="fas fa-credit-card"></i> New Card</button>
+
+    </div>
+
+    <!-- Recent Transactions -->
+    <div class="transactions">
+
+        <div class="section-title">
+            <h2>Recent Transactions</h2>
+        </div>
+
+        <table>
+
+            <tr>
+                <th>Name</th>
+                <th>Date</th>
+                <th>Amount</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>Amazon</td>
+                <td>31 May 2026</td>
+                <td>-$250</td>
+                <td><span class="success">Completed</span></td>
+            </tr>
+
+            <tr>
+                <td>Salary Payment</td>
+                <td>30 May 2026</td>
+                <td>+$3,000</td>
+                <td><span class="success">Completed</span></td>
+            </tr>
+
+            <tr>
+                <td>Netflix</td>
+                <td>29 May 2026</td>
+                <td>-$18</td>
+                <td><span class="pending">Pending</span></td>
+            </tr>
+
+            <tr>
+                <td>Electric Bill</td>
+                <td>28 May 2026</td>
+                <td>-$120</td>
+                <td><span class="success">Completed</span></td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

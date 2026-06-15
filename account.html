@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Accounts | NovaBank</title>
+
+<link rel="stylesheet" href="account.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+
+    <div class="logo">
+        <h2>SecureBank</h2>
+    </div>
+
+    <ul>
+        <li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+        <li class="active">
+            <a href="account.html"><i class="fas fa-wallet"></i> Accounts</a>
+        </li>
+        <li><a href="transfer.html"><i class="fas fa-money-bill-transfer"></i> Transfer</a></li>
+        <li><a href="investment.html"><i class="fas fa-chart-line"></i> Investments</a></li>
+        <li><a href="#"><i class="fas fa-credit-card"></i> Cards</a></li>
+        <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+    </ul>
+
+</div>
+
+<!-- Main Content -->
+<div class="main-content">
+
+    <!-- Header -->
+    <div class="header">
+        <h1>My Accounts</h1>
+        <p>Manage all your banking accounts in one place.</p>
+    </div>
+
+    <!-- Account Cards -->
+    <div class="accounts-grid">
+
+        <div class="account-card primary">
+            <div class="card-top">
+                <span>Savings Account</span>
+                <i class="fas fa-wallet"></i>
+            </div>
+
+            <h2>$24,500.00</h2>
+
+            <p>Account No: **** 4587</p>
+
+            <div class="status active">
+                Active
+            </div>
+        </div>
+
+        <div class="account-card">
+            <div class="card-top">
+                <span>Current Account</span>
+                <i class="fas fa-building-columns"></i>
+            </div>
+
+            <h2>$8,750.00</h2>
+
+            <p>Account No: **** 9921</p>
+
+            <div class="status active">
+                Active
+            </div>
+        </div>
+
+        <div class="account-card">
+            <div class="card-top">
+                <span>Investment Account</span>
+                <i class="fas fa-chart-line"></i>
+            </div>
+
+            <h2>$55,300.00</h2>
+
+            <p>Account No: **** 7654</p>
+
+            <div class="status active">
+                Active
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="actions">
+
+        <button>
+            <i class="fas fa-paper-plane"></i>
+            Transfer
+        </button>
+
+        <button>
+            <i class="fas fa-download"></i>
+            Deposit
+        </button>
+
+        <button>
+            <i class="fas fa-file-invoice"></i>
+            Statement
+        </button>
+
+        <button>
+            <i class="fas fa-credit-card"></i>
+            New Card
+        </button>
+
+    </div>
+
+    <!-- Transaction Table -->
+    <div class="transactions">
+
+        <h2>Recent Account Activity</h2>
+
+        <table>
+
+            <tr>
+                <th>Date</th>
+                <th>Description</th>
+                <th>Account</th>
+                <th>Amount</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>01 Jun 2026</td>
+                <td>Salary Deposit</td>
+                <td>Savings</td>
+                <td class="credit">+$3,000</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>31 May 2026</td>
+                <td>Online Transfer</td>
+                <td>Current</td>
+                <td class="debit">-$500</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>30 May 2026</td>
+                <td>Investment Return</td>
+                <td>Investment</td>
+                <td class="credit">+$1,250</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>29 May 2026</td>
+                <td>Utility Payment</td>
+                <td>Savings</td>
+                <td class="debit">-$120</td>
+                <td>Completed</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="/account.js"></script>
+
+</body>
+</html>
